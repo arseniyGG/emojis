@@ -1,0 +1,90 @@
+:root {
+    font-size: 16px;
+    --text-color: #CCF8CF;
+    --bg-gradient: linear-gradient(92.33deg, #196B78 0.12%, #138496 100%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+header {
+    height: 295px;
+    background: var(--bg-gradient);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+
+    h1 {
+        color: var(--text-color);
+        font-size: 4.5rem;
+        margin-top: 4rem;
+    }
+
+    p {
+        font-size: 1.2rem;
+        color: var(--text-color);
+        opacity: 0.75;
+        font-weight: 400;
+    }
+
+    position: relative;
+
+    input {
+        position: absolute;
+        bottom: -2rem;
+        width: 820px;
+        max-width: 90%;
+        height: 4rem;
+        border-radius: 5px;
+        border: 1px solid #CED4DA;
+        padding: 0 2rem;
+        font-size: 1.5rem;
+
+        &::placeholder {
+            color: #ABB5BE;
+        }
+    }
+}
+
+.emoji-list {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    max-width: 90%;
+    margin: 5rem auto 5rem auto;
+
+    .emoji-list-item {
+        display: flex;
+        flex-direction: column;
+        gap: 1.1rem;
+        justify-content: center;
+        text-align: center;
+        width: 19rem;
+        height: 11.5rem;
+        border-radius: 0.25rem;
+        border: 1px solid #DEE2E6;
+        box-shadow: 0px 4px 4px 0px #00000040;
+        padding: 1.5rem;
+
+        .emoji-icon {
+            font-size: 3rem;
+        }
+
+        .emoji-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .emoji-keywords {
+            font-size: 0.75rem;
+            color: #3F444A;
+        }
+    }
+}
